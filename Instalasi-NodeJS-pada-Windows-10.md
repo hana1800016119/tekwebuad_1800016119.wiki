@@ -14,3 +14,37 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 **2. Ekosistem Sistem Operasi** 
 ![image](https://user-images.githubusercontent.com/62321033/76933837-9cdfbd00-6920-11ea-887a-5e95a495bc01.png)
 
+**3. Instalasi Node.JS**
+Langkah 1 : Download Node.JS
+Untuk Download Node.JS Saya Menggunakan Windows Installer(.msi) 64-bit
+Link download Node.JS terdapat di website resmi Node.Js : https://nodejs.org/en/download/
+![image](https://user-images.githubusercontent.com/62321033/76934798-660aa680-6922-11ea-9d59-11da3c953e72.png)
+Gambar 1.1
+Langkah 2 : Install Node.JS
+Setelah Download selesai jalankan file Node.JS Installer(.msi)
+![image](https://user-images.githubusercontent.com/62321033/76934833-7f135780-6922-11ea-94a9-c4fb1c480e52.png)
+Gambar 2.1.1
+![image](https://user-images.githubusercontent.com/62321033/76934899-a2d69d80-6922-11ea-81cd-e201256121cc.png)
+Gambar 2.1.2
+2. Pilih Direktori untuk menyimpan Node.JS
+![image](https://user-images.githubusercontent.com/62321033/76935051-f6e18200-6922-11ea-9798-7f2c8c5a580a.png)
+Gambar 2.2
+3. Sesampainya di Custom Step Pembaca alangkah baiknya memahami
+bahwa Installer Node.JS melakukan pengesetan otomatis Path NPM/Node pada environment variable Windows.
+![image](https://user-images.githubusercontent.com/62321033/76935163-3019f200-6923-11ea-8fc2-f0ac20d39324.png)
+Gambar 2.3
+4. Next, Kemudian pilih Install dan Run Administrator
+![image](https://user-images.githubusercontent.com/62321033/76935235-52137480-6923-11ea-9c9b-5059bc290db9.png)
+Gambar 2.4
+5. Tunggu hingga Installasi selesai dan tekan finish.
+![image](https://user-images.githubusercontent.com/62321033/76935268-65264480-6923-11ea-8b34-79f645e5fd35.png)
+Gambar 2.5
+6. Cek Installasi Node.JS
+Untuk cek Installasi Node.JS telah terpasang dengan sempurna di Windows, Pembaca hanya cukup membuka CMD (Command Line) Windows dan mengetikkan perintah
+**node -v**
+**# OR**
+**npm -v**
+kemudian Enter, seperti gambar berikut :
+![image](https://user-images.githubusercontent.com/62321033/76935524-d6fe8e00-6923-11ea-9b26-327ecab917f5.png)
+Gambar 2.6
+Jika hasil command seperti tampilan diatas, maka instalasi Node.JS sudah berhasil.
