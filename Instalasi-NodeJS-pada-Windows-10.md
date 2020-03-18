@@ -11,6 +11,6 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 6. Database NoSQL seperti MongoDB dan CouchDB mendukung langsung Javascript sehingga interfacing dengan database ini akan jauh lebih mudah.
 7. Node.js memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari JavaScript, Namun JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada kekhawatiran bahwa browser tidak mendukung fitur-fitur di Node.js.
 
-2. Ekosistem Sistem Operasi 
+**2. Ekosistem Sistem Operasi** 
 ![image](https://user-images.githubusercontent.com/62321033/76933837-9cdfbd00-6920-11ea-887a-5e95a495bc01.png)
 
