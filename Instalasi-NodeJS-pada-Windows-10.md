@@ -64,3 +64,7 @@ kemudian Enter, seperti gambar berikut :
 Gambar 2.6
 
 Jika hasil command seperti tampilan diatas, maka instalasi Node.JS sudah berhasil.
+
+**4. Nodejs dan NPM yang Berhasil Dipasang**
+
+![image](https://user-images.githubusercontent.com/62321033/76935885-876c9200-6924-11ea-82e9-98492f8cb049.png)
